@@ -1,6 +1,14 @@
 # environments
 .env
 
-# ides
+# jetbrains
 .idea*
 
+# configuration
+.python-version
+
+# cache
+.DS_store
+
+# private
+demos/*
