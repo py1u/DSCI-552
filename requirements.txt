@@ -1,0 +1,6 @@
+# libraries
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
